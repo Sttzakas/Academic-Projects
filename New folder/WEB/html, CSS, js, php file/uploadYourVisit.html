@@ -1,0 +1,146 @@
+<!DOCTYPE>
+<html lang="en">
+<meta charset="utf-8">
+<link rel = "stylesheet" type = "text/css" href = "csstest.css"/>
+<header>
+<div class="box-7">
+<h2>Upload Your Visit</h2>
+</div>
+<br>
+<p>Note: Pop-up will be showed if you are in distance of</p>
+<p>20 metres or less from your Place Of Interest</p>
+<br>
+</header>
+<body>
+<div type="text" id="message" onload></div>
+
+<script type="text/javascript" src="uploadYourVisit.js" ></script>
+<script>
+ var array = new Array(0,0,0,0,0);
+ function convertion(text,start,l)
+ {
+	var id="" ;
+	var name="" ;
+	var end=0 ;
+	
+	var string = text ; //5SeparatorfactorynextLine
+		
+			for(let k=start; k < string.length ; k++)
+			{
+				if(string[k] == 'S')
+				{
+					for(let i = start ; i < k ; i++)
+					{
+						id+= string[i] ;
+					}
+					end = k+8 ;
+					break ;
+				}
+			}
+			j = 0 ;
+			
+			for(let k=end+1; k < string.length ; k++)
+			{
+				if(string[k] == 'n' && j==0)
+				{
+					start = k ;
+					j++ ;
+				}
+				else if(string[k] == 'e' && j==1)
+				{
+					j++ ;
+				}
+				else if(string[k] == 'x' && j==2)
+				{
+					j++ ;
+				}
+				else if(string[k] == 't' && j==3)
+				{
+					j++ ;
+				}
+				else if(string[k] == 'L' && j==4)
+				{
+					j++ ;
+				}
+				else if(string[k] == 'i' && j==5)
+				{
+					j++ ;
+				}
+				else if(string[k] == 'n' && j==6)
+				{
+					j++ ;
+				}
+				else if(string[k] == 'e' && j==7)
+				{
+					j++ ;
+					for(let i = end+1 ; i < start ; i++)
+					{
+						name+= string[i] ;
+						if(i-1 == start)
+						{
+							end = i-1 ;
+							
+						}
+					}
+					end = start + 7 ;
+					break ;
+				}
+				else
+				{
+					j =0 ;
+				}
+				
+			}
+			
+			console.log(id) ;
+			console.log(name) ;
+			
+			document.getElementById('message').innerHTML += '<form action=uploadYourVisit.php  method=POST id="line'+id+'" name="line'+id+'" >' + name +"<input type='number' name='line"+id+"' id='line"+id+"' value=''></input><br><input type='submit' id='sub'"+id+"'/></form>" ;
+			
+			
+			id="" ;
+			name="" ;
+			start=end+1 ;
+			array[l] = id ;
+			
+			if(start < text.length)
+			{
+				
+				l++ ;
+				convertion(text,start,l) ;
+				
+			}
+			else
+			{
+				
+			}
+		
+ }
+	
+	var xmlhttp = new XMLHttpRequest();
+	xmlhttp.onreadystatechange = function() 
+	{
+		if (this.readyState == 4 && this.status == 200) 
+		{
+			
+			string = this.responseText ;
+			
+			document.getElementById('message').innerHTML = '<form action=uploadYourVisit.php  method=POST id="line" name="line" >';
+			document.getElementById('message').innerHTML += "<h3>Insert the estimated number of visitors right of the place's name you visited</h3><p>So your visit publication will be completed</p>"
+			
+			convertion(string,0,0);
+			
+			
+			
+		}
+	};
+		
+	xmlhttp.open("POST","test.php?addVisit=",true);
+	xmlhttp.send();
+
+
+	
+</script>
+</body>
+</html>
+

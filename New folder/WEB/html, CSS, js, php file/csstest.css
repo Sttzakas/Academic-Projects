@@ -1,0 +1,159 @@
+	body {
+		background-color:lightblue;
+	}
+	.box  {
+		box-sizing: content-box;
+		height: 60px ;
+		width: 250px ;
+		padding: 5px;
+		margin: 10px;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-1	{
+		box-sizing: content-box;
+		height: 20px ;
+		width: 120px ;
+		padding: 5px;
+		margin: 10px;
+		border: 1px solid darkblue;
+		text-align: center;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-2	{
+		box-sizing: content-box;
+		height: 70px ;
+		width: 500px ;
+		padding: 5px;
+		margin: 10px;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-3	{
+		box-sizing: content-box;
+		height: 60px ;
+		width: 380px ;
+		padding: 5px;
+		margin: 10px;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-4	{
+		box-sizing: content-box;
+		height: 20px ;
+		width: 25px ;
+		padding: 5px;
+		margin: none;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-5	{
+		box-sizing: content-box
+		height: 20px ;
+		width: 60px ;
+		padding: 5px;
+		margin: none;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-6	{
+		box-sizing: content-box;
+		width: 100px ;
+		padding: 10px;
+		margin: none;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	.box-7	{
+		box-sizing: content-box;
+		width:200px;
+		padding: 10px;
+		margin: none;
+		border: 1px solid darkblue;
+		text-align: justify;
+		border-radius:10px;
+		background-color: lightgrey;
+	}
+	h3, h4, h2, h1	{
+		margin:5px;
+		text-align: justify;
+	}
+
+	.button {
+		width:120px;
+		height:30px;
+		margin:10px;
+		border:none;
+		color:white;
+		background-color:darkblue;
+		border-radius:8px;
+		justify-content:center;
+		transition-duration:0.4s;
+	}
+	.button:hover {
+		background-color: white;
+		color: blue;
+		border:1px solid blue;
+		
+		box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+	}
+	form  { 
+		display: table;      
+	}
+	p     { 
+		display: table-row;  
+		text-align:justify;
+	}
+	label { 
+		display: table-cell; 
+		margin:20px;
+		text-align:justify;
+	}
+	input { 
+		display: table-row; 
+	}
+	.btn-1	{
+		width:150px;
+		height:50px;
+		margin:10px;
+		border:none;
+		color:white;
+		background-color:darkblue;
+		border-radius:8px;
+		justify-content:center;
+		transition-duration:0.4s;
+	}
+	.btn-1:hover {
+		background-color: white;
+		color: blue;
+		border:1px solid blue;
+	}
+	.btn-2	{
+		width:80px;
+		height:25px;
+		margin:10px;
+		border:none;
+		color:white;
+		background-color:darkblue;
+		border-radius:8px;
+		justify-content:center;
+		transition-duration:0.4s;
+	}
+	.btn-2:hover {
+		background-color: white;
+		color: blue;
+		border:1px solid blue;
+	}

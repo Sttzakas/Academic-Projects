@@ -1,0 +1,47 @@
+<!DOCTYPE>
+<html lang="en">
+<meta charset="utf-8">
+<link rel = "stylesheet" type = "text/css" href = "csstest.css"/>
+<header>
+<div class="box-7">
+<h1> Welcome </h1>
+</div>
+<br>
+<p>This is 2021-2022 WEB Project</p>
+<p>In order to have full access you need to Log In/Register</p>
+<br>
+<br>
+<div class="box-1">
+<p> User Login Form</p>
+</div>
+<br>
+<form action="welcomePage.php" src="welcomePage.php" method="POST" id="userLogIn">
+<label>User</label>
+<input type="text" name="usernameLog" value="" id="unameLog"></input>
+</br>
+<label>Pass</label>
+<input type="password" name="passwordLog" value="" id="passLog"></input>
+<input class="btn-2" type="Submit" value="Log In" id="userLogInButton"></input>
+</form>
+<br>
+<p> User Register Form</p>
+<br>
+<form action="welcomePage.php" src="welcomePage.php" method="POST" id="userRegister">
+<label>User</label>
+<input type="text" name="usernameReg" value="" id="usernameReg"></input>
+</br>
+<label>Pass</label>
+<input type="password" name="passwordReg" value="" id="passwordReg"></input>
+<br>
+<label> Email </label>
+<input type="email" name="email" value="" id="emailReg"/>
+<input class="btn-2" type="Submit" value="Register" id="userRegisterButton"></input>
+</form>
+</header>
+</div>
+<body>
+<div id='txtHint'></div>
+
+<script type="text/javascript" src="regHandler.js" ></script>
+</body>
+</html>

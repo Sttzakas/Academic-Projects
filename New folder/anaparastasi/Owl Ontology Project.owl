@@ -1,0 +1,1746 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/stelios/ontologies/2022/5/myOnt"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/stelios/ontologies/2022/5/myOnt">
+    <Prefix name="" IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/myOnt"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#OmnivorousRodent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#TropicalFeline"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#amphibia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#clam"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocrodile"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#echinoderm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#elephant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#gorilla"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasAge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasWeight"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#helicopter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#horse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isCanibal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOmnivorous"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#lion"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#proboscis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#sponge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tiger"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#whale"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#zebra"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ChickenEat"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatenByOrca"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatten"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasDna"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasID"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#birdEatFish"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frogEat"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insectsareEatten"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasMother"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orcaEatFish"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#pantherHasChild"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rottensAreEattenBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snakeEat"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#color"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dna"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#identificationNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#Bat1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anakonda1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bigbadorca1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#black_or_white"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#calm1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocro1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dambo1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#serhantiger1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#spirit1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#willy1"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#OmnivorousRodent"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+            <ObjectComplementOf>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel"/>
+            </ObjectComplementOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#OmnivorousRodent"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#TropicalFeline"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+            <ObjectComplementOf>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tiger"/>
+            </ObjectComplementOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#TropicalFeline"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+        </ObjectUnionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#clam"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+            <ObjectComplementOf>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid"/>
+            </ObjectComplementOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+            <ObjectComplementOf>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone"/>
+            </ObjectComplementOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#sponge"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#echinoderm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasAge"/>
+        <DataMaxCardinality cardinality="2">
+            <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+            <Datatype abbreviatedIRI="xsd:nonNegativeInteger"/>
+        </DataMaxCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasWeight"/>
+        <DataAllValuesFrom>
+            <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+            <Datatype abbreviatedIRI="xsd:float"/>
+        </DataAllValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <ObjectComplementOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        </ObjectComplementOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isCanibal"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+        </ObjectAllValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOmnivorous"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <ObjectComplementOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        </ObjectComplementOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech"/>
+        </ObjectUnionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#amphibia"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#helicopter"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#clam"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocrodile"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#sponge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#echinoderm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#elephant"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#proboscis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#amphibia"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#gorilla"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#helicopter"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#horse"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#lion"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#proboscis"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#sponge"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#echinoderm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tiger"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#whale"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#zebra"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#amphibia"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#gorilla"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#echinoderm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#sponge"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#helicopter"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#proboscis"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#clam"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocrodile"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#horse"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#zebra"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#lion"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tiger"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#whale"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#Bat1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bat"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#Bat1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#helicopter"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#Bat1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#Bat1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anakonda1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anakonda1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anakonda1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anakonda1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#anemone1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ape1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bigbadorca1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bigbadorca1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bigbadorca1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bigbadorca1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#black_or_white"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#black_or_white"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#black_or_white"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#zebra"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#black_or_white"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#calm1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#clam"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#calm1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#calm1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#calm1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cnidaria"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#coral1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasAge"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasWeight"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isCanibal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocro1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocrodile"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocro1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocro1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crocro1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dambo1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#elephant"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dambo1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#proboscis"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dambo1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dambo1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#demosponge1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dove1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#eagle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#earthworm"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#amphibia"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasAge"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#OmnivorousRodent"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hamster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#gorilla"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#primate"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#worm"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#leech1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isCanibal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOmnivorous"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#serhantiger1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#serhantiger1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tiger"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#serhantiger1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#serhantiger1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#TropicalFeline"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#lion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#simba1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#spirit1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#horse"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#spirit1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#unlucky"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#spirit1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#spirit1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mollusca"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squid1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#squirrel1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#starfish1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#tuna1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#reptile"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#turtle1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#OmnivorousRodent"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rat"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#twich1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#TropicalFeline"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#felines"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wakandaBP1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#arthropod"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#invertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#wasp1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#white_shark1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#willy1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#cetacean"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#willy1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#vertebrates"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#willy1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#whale"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#willy1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ChickenEat"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken2"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rouster1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#king_kong1"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#color"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <Literal>orange</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#identificationNumber"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#name"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <Literal>CrabID1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#crab1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#grasshopper1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatenByOrca"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orcaEatFish"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatten"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#birdEatFish"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ChickenEat"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insectsareEatten"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frogEat"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasMother"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rottensAreEattenBy"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snakeEat"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatenByOrca"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orcaEatFish"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatten"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#birdEatFish"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frogEat"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insectsareEatten"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rottensAreEattenBy"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snakeEat"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasMother"/>
+    </FunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasDna"/>
+    </InverseFunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+    </SymmetricObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#pantherHasChild"/>
+    </SymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+    </TransitiveObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+    </TransitiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ChickenEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatenByOrca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatten"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasDna"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasID"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+            <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+        </ObjectSomeValuesFrom>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#birdEatFish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frogEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insectsareEatten"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasMother"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orcaEatFish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#pantherHasChild"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rottensAreEattenBy"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snakeEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#ChickenEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatenByOrca"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orca"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#FishAreEatten"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#bird"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasDna"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dna"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalHasID"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#identificationNumber"/>
+            <Datatype abbreviatedIRI="xsd:int"/>
+        </DataExactCardinality>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animalOmnivorous"/>
+            <ObjectUnionOf>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+                <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#gorilla"/>
+            </ObjectUnionOf>
+        </ObjectAllValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#birdEatFish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chickenisCanibal"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#chicken"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frogEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insect"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#insectsareEatten"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#frog"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasFather"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamalHasMother"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#mamal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#orcaEatFish"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#fish"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#pantherHasChild"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#panther"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rottensAreEattenBy"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snake"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#snakeEat"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#rodent"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#color"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dna"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#identificationNumber"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#name"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#animal"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+        <Datatype abbreviatedIRI="xsd:nonNegativeInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#color"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#dna"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#identificationNumber"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <HasKey>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasAge"/>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#age"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#hasWeight"/>
+        <DataProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#weight"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isOlderThan"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/stelios/ontologies/2022/5/untitled-ontology-31#isYoungerThan"/>
+    </HasKey>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

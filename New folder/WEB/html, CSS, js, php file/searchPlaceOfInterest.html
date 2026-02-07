@@ -1,0 +1,66 @@
+<!DOCTYPE>
+<html lang="en">
+<meta charset="utf-8">
+<link rel = "stylesheet" type = "text/css" href = "csstest.css"/>
+<header>
+<div class="box-3">
+<h2>Please Insert a Place Of Your Interest (POI)</h2>
+</div>
+<br>
+<p>Note: POIs ouside of your radious will not be visible</p>
+<br>
+</header>
+<body>
+<form action="searchPlaceofInterest.php" src="searchPlaceofInterest.php" method="POST" >
+<label>POI Name</label>
+<input type="search" name="searchBar" ></input>
+<br>
+<p><br>Filters By Category<br> <br></p>
+<select  name ="selector" action="searchPlaceofInterest.php" src="searchPlaceofInterest.php" method="POST" /*onchange="showFunc(this.value)"*/ >
+<option  id="non" name="non" value=''>Select Category</option>
+<option  id="all" name="searchBoxAll" value='All'>All</option>
+<option  id="restaurant" name="searchBoxRestaurant" value='Restaurant'>Restaurant</option>
+<option  id="cafe" name="searchBoxCafe" value='Cafe'>Cafe</option>
+<option id="service" name="searchBoxService" value='Service'>Service</option>
+<option  id="other" name="searchBoxOther" value='Other'>Other</option>
+</select>
+<br>
+<div id="txtHint"><div>
+<br>
+<input class="btn-2" type="Submit" value="Search"/>
+</form>
+<script>
+/*
+function showFunc(value,e)
+{
+	if (value == "") 
+	{
+		document.getElementById("txtHint").innerHTML = "";
+		return;
+	} 
+	else 
+	{
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function()
+		{
+			if (this.readyState == 4 && this.status == 200) 
+			{
+				document.getElementById("txtHint").innerHTML = this.responseText;
+				document.getElementById("txtHint").innerHTML +="<input class='btn-2' type='Submit' value='Search'/>";
+			}
+		};
+		
+		xmlhttp.open("POST","test.php?searchPOI=&category="+value,true);
+		xmlhttp.send();
+	
+	
+  }
+}
+
+
+
+*/
+</script>
+</body>
+</html>
+

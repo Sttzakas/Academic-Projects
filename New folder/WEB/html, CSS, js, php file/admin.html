@@ -1,0 +1,27 @@
+<!DOCTYPE>
+<html lang="en">
+<meta charset="utf-8">
+<header>
+<link rel = "stylesheet" type = "text/css" href = "csstest.css"/>
+</header>
+<body>
+<div class="box">
+<h4>Choose what you would like to do</h4>
+</div>
+<label type="text">Options</label>
+<form action="postLog.php" src="postLog.php" method="POST" name="Choice" id="Choice">
+<select name ="Choice" id="ChoiceVal">
+<option type="text" value='1'> Upload Data</option>
+<option type="text" value='2'> Data Validation</option>
+<option type="text" value=3> Delete all Data</option>
+<option type="text" value=4> Show Stats</option>
+<option type="text" value=5> Show Stats per Day</option>
+<option type="text" value=6> Show Stats per Hour</option>
+<input class="btn-2" type="submit" ></input>
+</select>
+</form>
+<div id="toChange"></div>
+<script type='text/javascript' src='admin.js'></script>
+</body>
+</html>
+

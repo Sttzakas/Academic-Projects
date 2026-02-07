@@ -1,0 +1,53 @@
+<!DOCTYPE>
+<html lang="en">
+<meta charset="utf-8">
+<link rel = "stylesheet" type = "text/css" href = "csstest.css"/>
+<header>
+<div class="box-2">
+<h2>Possible Contact with diagnosed COVID-19 user</h2>
+</div>
+<br>
+<br>
+</header>
+<div class="box-2">
+<body>
+<p>Following is a list showing places that you have visited in the last 7 days where: <br>
+a) there was an infected person in between 2 hours, and<br>
+b) have been diagnosed with COVID-19 since last 7 days
+</p>
+</div>
+<form method="POST" action="possibleInfectionContact.php" src="possibleInfectionContact.php" id="possibleInfectionContact" onsubmit='possFunc(e)'>
+<label>Get List </label>
+<input class="btn-2" type="Submit" name="getList" onclick='possFunc(e)'></input>
+</form>
+<div id='message'></div>
+<script type="text/javascript" >
+function possFunc(e)
+{
+	
+	
+	var xmlhttp = new XMLHttpRequest();
+    xmlhttp.onreadystatechange = function() 
+	{
+      if (this.readyState == 4 && this.status == 200) 
+	  {
+		if(this.responseText[0]=="N" && this.responseText[0]=="o")
+		{
+			document.getElementById('message').innerHTML = "Thankfully " + this.responseText ;
+		}
+		else
+		{
+			document.getElementById('message').innerHTML = this.responseText ;
+		}
+      }
+    };
+    xmlhttp.open("POST","test.php?contactWithInfected=",true);
+    xmlhttp.send();
+	
+	e.preventDefault();
+};
+</script>
+
+</body>
+</html>
+
